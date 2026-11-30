@@ -25,7 +25,9 @@ Free. No account. Your data stays on your phone.</p>
 
 Works with anything that writes to Health Connect: Fitbit and Google Health, Samsung Health, Garmin and others.
 
-## Pulse Live
+## New
+
+### Pulse Live
 
 Long-press **Ask Pulse** to start a real-time voice and camera session powered by your own Google AI Studio (Gemini) API key. Talk through how you're feeling for on-the-spot suggestions, or point your camera at a meal to log calories hands-free with one-tap undo.
 
