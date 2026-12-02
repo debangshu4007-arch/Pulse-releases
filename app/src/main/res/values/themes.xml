@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Pulse" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+    <!-- v1.3.3: launch window = the onboarding gradient + the P mark (MainActivity switches to Theme.Pulse in onCreate).
+         Android 12+ uses values-v31 (system splash: gradient centre colour + the same P). -->
+    <style name="Theme.Pulse.Launch" parent="Theme.Pulse">
+        <item name="android:windowBackground">@drawable/launch_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#FF262626</item>
+    </style>
+</resources>

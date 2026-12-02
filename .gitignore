@@ -1,0 +1,67 @@
+# --- Build output ---
+build/
+**/build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+*.ap_
+*.dex
+dist/
+out/
+logs/
+*.log
+
+# --- Local machine config ---
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Toolchains (JDKs, Android SDK, Gradle homes) ---
+tools/jdk*/
+tools/sdk/
+tools/gradle-*/
+tools/arm64-tools/
+
+# --- Signing keys and secrets: never commit ---
+keystore/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+*.env
+secrets.properties
+*secrets*.json
+google-services.json
+service-account*.json
+
+# --- Node / web tooling ---
+node_modules/
+
+# --- Generated design / export output ---
+tooling/figma/raw/
+tooling/figma/stage/
+tooling/figma/out/
+tooling/figma/hout/
+tooling/body3d/out/
+tooling/body3d/web-src/out/
+design/screens-*/
+
+# --- Backups ---
+**/orig/
+*.bak
+*.bak-*
+*.orig
+
+# Local design export output
+design/out/
+APK builds/
+builds/
+.cursor/

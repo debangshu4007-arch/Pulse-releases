@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.3.1 resource shrinking: keep the alert sounds (notification channel sound URIs) and the Firebase
+     web client id string looked up by name (Cloud.kt getIdentifier) even if the shrinker can't see a reference. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/alert_*,@string/default_web_client_id" />

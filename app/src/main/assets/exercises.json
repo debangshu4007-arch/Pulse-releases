@@ -1,0 +1,1903 @@
+[
+{
+"id": "bench_press_barbell",
+"name": "Bench Press (Barbell)",
+"primary": "Chest",
+"secondary": [
+"Triceps",
+"Shoulders"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bench_press_dumbbell",
+"name": "Bench Press (Dumbbell)",
+"primary": "Chest",
+"secondary": [
+"Triceps",
+"Shoulders"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "incline_bench_press_barbell",
+"name": "Incline Bench Press (Barbell)",
+"primary": "Chest",
+"secondary": [
+"Shoulders",
+"Triceps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "incline_bench_press_dumbbell",
+"name": "Incline Bench Press (Dumbbell)",
+"primary": "Chest",
+"secondary": [
+"Shoulders",
+"Triceps"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "decline_bench_press_barbell",
+"name": "Decline Bench Press (Barbell)",
+"primary": "Chest",
+"secondary": [
+"Triceps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "close_grip_bench_press_barbell",
+"name": "Close Grip Bench Press (Barbell)",
+"primary": "Triceps",
+"secondary": [
+"Chest"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bench_press_smith_machine",
+"name": "Bench Press (Smith Machine)",
+"primary": "Chest",
+"secondary": [
+"Triceps",
+"Shoulders"
+],
+"equipment": "Smith Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "chest_press_machine",
+"name": "Chest Press (Machine)",
+"primary": "Chest",
+"secondary": [
+"Triceps"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "incline_chest_press_machine",
+"name": "Incline Chest Press (Machine)",
+"primary": "Chest",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "chest_fly_dumbbell",
+"name": "Chest Fly (Dumbbell)",
+"primary": "Chest",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "incline_chest_fly_dumbbell",
+"name": "Incline Chest Fly (Dumbbell)",
+"primary": "Chest",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "pec_deck_machine",
+"name": "Pec Deck (Machine)",
+"primary": "Chest",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "cable_fly_crossover_cable",
+"name": "Cable Fly Crossover (Cable)",
+"primary": "Chest",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "low_cable_fly_cable",
+"name": "Low Cable Fly (Cable)",
+"primary": "Chest",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "push_up",
+"name": "Push Up",
+"primary": "Chest",
+"secondary": [
+"Triceps",
+"Shoulders"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "incline_push_up",
+"name": "Incline Push Up",
+"primary": "Chest",
+"secondary": [
+"Triceps"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "diamond_push_up",
+"name": "Diamond Push Up",
+"primary": "Triceps",
+"secondary": [
+"Chest"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "chest_dip",
+"name": "Chest Dip",
+"primary": "Chest",
+"secondary": [
+"Triceps"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "assisted_dip_machine",
+"name": "Assisted Dip (Machine)",
+"primary": "Chest",
+"secondary": [
+"Triceps"
+],
+"equipment": "Machine",
+"type": "ASSISTED"
+},
+{
+"id": "pullover_dumbbell",
+"name": "Pullover (Dumbbell)",
+"primary": "Chest",
+"secondary": [
+"Lats"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "overhead_press_barbell",
+"name": "Overhead Press (Barbell)",
+"primary": "Shoulders",
+"secondary": [
+"Triceps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "seated_shoulder_press_dumbbell",
+"name": "Seated Shoulder Press (Dumbbell)",
+"primary": "Shoulders",
+"secondary": [
+"Triceps"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "shoulder_press_machine",
+"name": "Shoulder Press (Machine)",
+"primary": "Shoulders",
+"secondary": [
+"Triceps"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "arnold_press_dumbbell",
+"name": "Arnold Press (Dumbbell)",
+"primary": "Shoulders",
+"secondary": [
+"Triceps"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "push_press_barbell",
+"name": "Push Press (Barbell)",
+"primary": "Shoulders",
+"secondary": [
+"Triceps",
+"Quads"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "lateral_raise_dumbbell",
+"name": "Lateral Raise (Dumbbell)",
+"primary": "Shoulders",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "lateral_raise_cable",
+"name": "Lateral Raise (Cable)",
+"primary": "Shoulders",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "lateral_raise_machine",
+"name": "Lateral Raise (Machine)",
+"primary": "Shoulders",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "front_raise_dumbbell",
+"name": "Front Raise (Dumbbell)",
+"primary": "Shoulders",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "rear_delt_fly_dumbbell",
+"name": "Rear Delt Fly (Dumbbell)",
+"primary": "Shoulders",
+"secondary": [
+"Upper Back"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "reverse_pec_deck_machine",
+"name": "Reverse Pec Deck (Machine)",
+"primary": "Shoulders",
+"secondary": [
+"Upper Back"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "face_pull_cable",
+"name": "Face Pull (Cable)",
+"primary": "Shoulders",
+"secondary": [
+"Upper Back"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "upright_row_barbell",
+"name": "Upright Row (Barbell)",
+"primary": "Shoulders",
+"secondary": [
+"Traps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "pike_push_up",
+"name": "Pike Push Up",
+"primary": "Shoulders",
+"secondary": [
+"Triceps"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "handstand_push_up",
+"name": "Handstand Push Up",
+"primary": "Shoulders",
+"secondary": [
+"Triceps"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "shrug_barbell",
+"name": "Shrug (Barbell)",
+"primary": "Traps",
+"secondary": [],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "shrug_dumbbell",
+"name": "Shrug (Dumbbell)",
+"primary": "Traps",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "triceps_pushdown_cable",
+"name": "Triceps Pushdown (Cable)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "triceps_rope_pushdown_cable",
+"name": "Triceps Rope Pushdown (Cable)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "overhead_triceps_extension_cable",
+"name": "Overhead Triceps Extension (Cable)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "overhead_triceps_extension_dumbbell",
+"name": "Overhead Triceps Extension (Dumbbell)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "skullcrusher_ez_bar",
+"name": "Skullcrusher (EZ Bar)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "EZ Bar",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "skullcrusher_dumbbell",
+"name": "Skullcrusher (Dumbbell)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "triceps_kickback_dumbbell",
+"name": "Triceps Kickback (Dumbbell)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "triceps_dip",
+"name": "Triceps Dip",
+"primary": "Triceps",
+"secondary": [
+"Chest"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "bench_dip",
+"name": "Bench Dip",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "triceps_extension_machine",
+"name": "Triceps Extension (Machine)",
+"primary": "Triceps",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bicep_curl_barbell",
+"name": "Bicep Curl (Barbell)",
+"primary": "Biceps",
+"secondary": [
+"Forearms"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bicep_curl_dumbbell",
+"name": "Bicep Curl (Dumbbell)",
+"primary": "Biceps",
+"secondary": [
+"Forearms"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bicep_curl_ez_bar",
+"name": "Bicep Curl (EZ Bar)",
+"primary": "Biceps",
+"secondary": [
+"Forearms"
+],
+"equipment": "EZ Bar",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bicep_curl_cable",
+"name": "Bicep Curl (Cable)",
+"primary": "Biceps",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "hammer_curl_dumbbell",
+"name": "Hammer Curl (Dumbbell)",
+"primary": "Biceps",
+"secondary": [
+"Forearms"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "rope_hammer_curl_cable",
+"name": "Rope Hammer Curl (Cable)",
+"primary": "Biceps",
+"secondary": [
+"Forearms"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "incline_curl_dumbbell",
+"name": "Incline Curl (Dumbbell)",
+"primary": "Biceps",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "preacher_curl_ez_bar",
+"name": "Preacher Curl (EZ Bar)",
+"primary": "Biceps",
+"secondary": [],
+"equipment": "EZ Bar",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "preacher_curl_machine",
+"name": "Preacher Curl (Machine)",
+"primary": "Biceps",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "concentration_curl_dumbbell",
+"name": "Concentration Curl (Dumbbell)",
+"primary": "Biceps",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "spider_curl_dumbbell",
+"name": "Spider Curl (Dumbbell)",
+"primary": "Biceps",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "reverse_curl_ez_bar",
+"name": "Reverse Curl (EZ Bar)",
+"primary": "Forearms",
+"secondary": [
+"Biceps"
+],
+"equipment": "EZ Bar",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "wrist_curl_dumbbell",
+"name": "Wrist Curl (Dumbbell)",
+"primary": "Forearms",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "reverse_wrist_curl_dumbbell",
+"name": "Reverse Wrist Curl (Dumbbell)",
+"primary": "Forearms",
+"secondary": [],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "farmer_s_walk_dumbbell",
+"name": "Farmer's Walk (Dumbbell)",
+"primary": "Forearms",
+"secondary": [
+"Traps",
+"Full Body"
+],
+"equipment": "Dumbbell",
+"type": "DISTANCE"
+},
+{
+"id": "dead_hang",
+"name": "Dead Hang",
+"primary": "Forearms",
+"secondary": [
+"Lats"
+],
+"equipment": "Bodyweight",
+"type": "DURATION"
+},
+{
+"id": "deadlift_barbell",
+"name": "Deadlift (Barbell)",
+"primary": "Lower Back",
+"secondary": [
+"Hamstrings",
+"Glutes",
+"Traps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "sumo_deadlift_barbell",
+"name": "Sumo Deadlift (Barbell)",
+"primary": "Glutes",
+"secondary": [
+"Hamstrings",
+"Lower Back",
+"Adductors"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "romanian_deadlift_barbell",
+"name": "Romanian Deadlift (Barbell)",
+"primary": "Hamstrings",
+"secondary": [
+"Glutes",
+"Lower Back"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "romanian_deadlift_dumbbell",
+"name": "Romanian Deadlift (Dumbbell)",
+"primary": "Hamstrings",
+"secondary": [
+"Glutes"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "stiff_leg_deadlift_barbell",
+"name": "Stiff Leg Deadlift (Barbell)",
+"primary": "Hamstrings",
+"secondary": [
+"Lower Back"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "trap_bar_deadlift_trap_bar",
+"name": "Trap Bar Deadlift (Trap Bar)",
+"primary": "Quads",
+"secondary": [
+"Glutes",
+"Hamstrings"
+],
+"equipment": "Trap Bar",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "rack_pull_barbell",
+"name": "Rack Pull (Barbell)",
+"primary": "Lower Back",
+"secondary": [
+"Traps",
+"Glutes"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "good_morning_barbell",
+"name": "Good Morning (Barbell)",
+"primary": "Hamstrings",
+"secondary": [
+"Lower Back"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "back_extension",
+"name": "Back Extension",
+"primary": "Lower Back",
+"secondary": [
+"Glutes",
+"Hamstrings"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "back_extension_machine",
+"name": "Back Extension (Machine)",
+"primary": "Lower Back",
+"secondary": [
+"Glutes"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "pull_up",
+"name": "Pull Up",
+"primary": "Lats",
+"secondary": [
+"Biceps",
+"Upper Back"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "chin_up",
+"name": "Chin Up",
+"primary": "Lats",
+"secondary": [
+"Biceps"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "weighted_pull_up",
+"name": "Weighted Pull Up",
+"primary": "Lats",
+"secondary": [
+"Biceps"
+],
+"equipment": "Bodyweight",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "assisted_pull_up_machine",
+"name": "Assisted Pull Up (Machine)",
+"primary": "Lats",
+"secondary": [
+"Biceps"
+],
+"equipment": "Machine",
+"type": "ASSISTED"
+},
+{
+"id": "lat_pulldown_cable",
+"name": "Lat Pulldown (Cable)",
+"primary": "Lats",
+"secondary": [
+"Biceps"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "close_grip_lat_pulldown_cable",
+"name": "Close Grip Lat Pulldown (Cable)",
+"primary": "Lats",
+"secondary": [
+"Biceps"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "single_arm_lat_pulldown_cable",
+"name": "Single Arm Lat Pulldown (Cable)",
+"primary": "Lats",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "straight_arm_pulldown_cable",
+"name": "Straight Arm Pulldown (Cable)",
+"primary": "Lats",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bent_over_row_barbell",
+"name": "Bent Over Row (Barbell)",
+"primary": "Upper Back",
+"secondary": [
+"Lats",
+"Biceps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "pendlay_row_barbell",
+"name": "Pendlay Row (Barbell)",
+"primary": "Upper Back",
+"secondary": [
+"Lats"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "dumbbell_row_dumbbell",
+"name": "Dumbbell Row (Dumbbell)",
+"primary": "Lats",
+"secondary": [
+"Upper Back",
+"Biceps"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "seated_cable_row_cable",
+"name": "Seated Cable Row (Cable)",
+"primary": "Upper Back",
+"secondary": [
+"Lats",
+"Biceps"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "t_bar_row_barbell",
+"name": "T Bar Row (Barbell)",
+"primary": "Upper Back",
+"secondary": [
+"Lats"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "chest_supported_row_machine",
+"name": "Chest Supported Row (Machine)",
+"primary": "Upper Back",
+"secondary": [
+"Lats"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "seated_row_machine",
+"name": "Seated Row (Machine)",
+"primary": "Upper Back",
+"secondary": [
+"Lats"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "inverted_row",
+"name": "Inverted Row",
+"primary": "Upper Back",
+"secondary": [
+"Biceps"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "meadows_row_barbell",
+"name": "Meadows Row (Barbell)",
+"primary": "Lats",
+"secondary": [
+"Upper Back"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "back_squat_barbell",
+"name": "Back Squat (Barbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes",
+"Hamstrings"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "front_squat_barbell",
+"name": "Front Squat (Barbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes",
+"Abs"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "goblet_squat_dumbbell",
+"name": "Goblet Squat (Dumbbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "squat_smith_machine",
+"name": "Squat (Smith Machine)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Smith Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "hack_squat_machine",
+"name": "Hack Squat (Machine)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "leg_press_machine",
+"name": "Leg Press (Machine)",
+"primary": "Quads",
+"secondary": [
+"Glutes",
+"Hamstrings"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "pendulum_squat_machine",
+"name": "Pendulum Squat (Machine)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "bodyweight_squat",
+"name": "Bodyweight Squat",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "bulgarian_split_squat_dumbbell",
+"name": "Bulgarian Split Squat (Dumbbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "walking_lunge_dumbbell",
+"name": "Walking Lunge (Dumbbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "reverse_lunge_dumbbell",
+"name": "Reverse Lunge (Dumbbell)",
+"primary": "Glutes",
+"secondary": [
+"Quads"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "lunge_barbell",
+"name": "Lunge (Barbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "step_up_dumbbell",
+"name": "Step Up (Dumbbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Dumbbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "leg_extension_machine",
+"name": "Leg Extension (Machine)",
+"primary": "Quads",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "lying_leg_curl_machine",
+"name": "Lying Leg Curl (Machine)",
+"primary": "Hamstrings",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "seated_leg_curl_machine",
+"name": "Seated Leg Curl (Machine)",
+"primary": "Hamstrings",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "nordic_hamstring_curl",
+"name": "Nordic Hamstring Curl",
+"primary": "Hamstrings",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "hip_thrust_barbell",
+"name": "Hip Thrust (Barbell)",
+"primary": "Glutes",
+"secondary": [
+"Hamstrings"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "hip_thrust_machine",
+"name": "Hip Thrust (Machine)",
+"primary": "Glutes",
+"secondary": [
+"Hamstrings"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "glute_bridge",
+"name": "Glute Bridge",
+"primary": "Glutes",
+"secondary": [
+"Hamstrings"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "cable_kickback_cable",
+"name": "Cable Kickback (Cable)",
+"primary": "Glutes",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "hip_abduction_machine",
+"name": "Hip Abduction (Machine)",
+"primary": "Abductors",
+"secondary": [
+"Glutes"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "hip_adduction_machine",
+"name": "Hip Adduction (Machine)",
+"primary": "Adductors",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "standing_calf_raise_machine",
+"name": "Standing Calf Raise (Machine)",
+"primary": "Calves",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "seated_calf_raise_machine",
+"name": "Seated Calf Raise (Machine)",
+"primary": "Calves",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "calf_raise",
+"name": "Calf Raise",
+"primary": "Calves",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "calf_press_on_leg_press_machine",
+"name": "Calf Press on Leg Press (Machine)",
+"primary": "Calves",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "kettlebell_swing_kettlebell",
+"name": "Kettlebell Swing (Kettlebell)",
+"primary": "Glutes",
+"secondary": [
+"Hamstrings",
+"Lower Back"
+],
+"equipment": "Kettlebell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "kettlebell_goblet_squat_kettlebell",
+"name": "Kettlebell Goblet Squat (Kettlebell)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Kettlebell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "turkish_get_up_kettlebell",
+"name": "Turkish Get Up (Kettlebell)",
+"primary": "Full Body",
+"secondary": [
+"Shoulders",
+"Abs"
+],
+"equipment": "Kettlebell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "clean_barbell",
+"name": "Clean (Barbell)",
+"primary": "Full Body",
+"secondary": [
+"Quads",
+"Traps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "power_clean_barbell",
+"name": "Power Clean (Barbell)",
+"primary": "Full Body",
+"secondary": [
+"Quads",
+"Traps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "snatch_barbell",
+"name": "Snatch (Barbell)",
+"primary": "Full Body",
+"secondary": [
+"Shoulders",
+"Quads"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "thruster_barbell",
+"name": "Thruster (Barbell)",
+"primary": "Full Body",
+"secondary": [
+"Quads",
+"Shoulders"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "burpee",
+"name": "Burpee",
+"primary": "Full Body",
+"secondary": [
+"Chest",
+"Quads"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "crunch",
+"name": "Crunch",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "cable_crunch_cable",
+"name": "Cable Crunch (Cable)",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "crunch_machine",
+"name": "Crunch (Machine)",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "hanging_leg_raise",
+"name": "Hanging Leg Raise",
+"primary": "Abs",
+"secondary": [
+"Obliques"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "hanging_knee_raise",
+"name": "Hanging Knee Raise",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "lying_leg_raise",
+"name": "Lying Leg Raise",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "sit_up",
+"name": "Sit Up",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "decline_sit_up",
+"name": "Decline Sit Up",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "ab_wheel_rollout",
+"name": "Ab Wheel Rollout",
+"primary": "Abs",
+"secondary": [
+"Lats"
+],
+"equipment": "Other",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "plank",
+"name": "Plank",
+"primary": "Abs",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Bodyweight",
+"type": "DURATION"
+},
+{
+"id": "side_plank",
+"name": "Side Plank",
+"primary": "Obliques",
+"secondary": [
+"Abs"
+],
+"equipment": "Bodyweight",
+"type": "DURATION"
+},
+{
+"id": "russian_twist",
+"name": "Russian Twist",
+"primary": "Obliques",
+"secondary": [
+"Abs"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "bicycle_crunch",
+"name": "Bicycle Crunch",
+"primary": "Abs",
+"secondary": [
+"Obliques"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "mountain_climber",
+"name": "Mountain Climber",
+"primary": "Abs",
+"secondary": [
+"Cardio"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "pallof_press_cable",
+"name": "Pallof Press (Cable)",
+"primary": "Obliques",
+"secondary": [
+"Abs"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "woodchopper_cable",
+"name": "Woodchopper (Cable)",
+"primary": "Obliques",
+"secondary": [
+"Abs"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "dead_bug",
+"name": "Dead Bug",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "hollow_body_hold",
+"name": "Hollow Body Hold",
+"primary": "Abs",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "DURATION"
+},
+{
+"id": "wall_sit",
+"name": "Wall Sit",
+"primary": "Quads",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "DURATION"
+},
+{
+"id": "neck_curl_plate",
+"name": "Neck Curl (Plate)",
+"primary": "Neck",
+"secondary": [],
+"equipment": "Plate",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "running",
+"name": "Running",
+"primary": "Cardio",
+"secondary": [
+"Quads",
+"Calves"
+],
+"equipment": "None",
+"type": "DISTANCE"
+},
+{
+"id": "treadmill_run_machine",
+"name": "Treadmill Run (Machine)",
+"primary": "Cardio",
+"secondary": [
+"Quads",
+"Calves"
+],
+"equipment": "Machine",
+"type": "DISTANCE"
+},
+{
+"id": "treadmill_walk_machine",
+"name": "Treadmill Walk (Machine)",
+"primary": "Cardio",
+"secondary": [
+"Calves"
+],
+"equipment": "Machine",
+"type": "DISTANCE"
+},
+{
+"id": "incline_walk_machine",
+"name": "Incline Walk (Machine)",
+"primary": "Cardio",
+"secondary": [
+"Glutes",
+"Calves"
+],
+"equipment": "Machine",
+"type": "DISTANCE"
+},
+{
+"id": "cycling",
+"name": "Cycling",
+"primary": "Cardio",
+"secondary": [
+"Quads"
+],
+"equipment": "None",
+"type": "DISTANCE"
+},
+{
+"id": "stationary_bike_machine",
+"name": "Stationary Bike (Machine)",
+"primary": "Cardio",
+"secondary": [
+"Quads"
+],
+"equipment": "Machine",
+"type": "DISTANCE"
+},
+{
+"id": "rowing_machine_machine",
+"name": "Rowing Machine (Machine)",
+"primary": "Cardio",
+"secondary": [
+"Upper Back",
+"Quads"
+],
+"equipment": "Machine",
+"type": "DISTANCE"
+},
+{
+"id": "elliptical_machine",
+"name": "Elliptical (Machine)",
+"primary": "Cardio",
+"secondary": [
+"Quads"
+],
+"equipment": "Machine",
+"type": "DISTANCE"
+},
+{
+"id": "stair_climber_machine",
+"name": "Stair Climber (Machine)",
+"primary": "Cardio",
+"secondary": [
+"Glutes",
+"Quads"
+],
+"equipment": "Machine",
+"type": "DURATION"
+},
+{
+"id": "jump_rope",
+"name": "Jump Rope",
+"primary": "Cardio",
+"secondary": [
+"Calves"
+],
+"equipment": "Other",
+"type": "DURATION"
+},
+{
+"id": "swimming",
+"name": "Swimming",
+"primary": "Cardio",
+"secondary": [
+"Lats",
+"Shoulders"
+],
+"equipment": "None",
+"type": "DISTANCE"
+},
+{
+"id": "battle_ropes",
+"name": "Battle Ropes",
+"primary": "Cardio",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Other",
+"type": "DURATION"
+},
+{
+"id": "sled_push",
+"name": "Sled Push",
+"primary": "Quads",
+"secondary": [
+"Glutes",
+"Cardio"
+],
+"equipment": "Other",
+"type": "DISTANCE"
+},
+{
+"id": "box_jump",
+"name": "Box Jump",
+"primary": "Quads",
+"secondary": [
+"Glutes",
+"Calves"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "jumping_jack",
+"name": "Jumping Jack",
+"primary": "Cardio",
+"secondary": [],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "band_pull_apart_band",
+"name": "Band Pull Apart (Band)",
+"primary": "Upper Back",
+"secondary": [
+"Shoulders"
+],
+"equipment": "Band",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "banded_face_pull_band",
+"name": "Banded Face Pull (Band)",
+"primary": "Shoulders",
+"secondary": [
+"Upper Back"
+],
+"equipment": "Band",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "landmine_press_barbell",
+"name": "Landmine Press (Barbell)",
+"primary": "Shoulders",
+"secondary": [
+"Chest",
+"Triceps"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "cable_row_single_arm_cable",
+"name": "Cable Row Single Arm (Cable)",
+"primary": "Lats",
+"secondary": [
+"Upper Back"
+],
+"equipment": "Cable",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "zercher_squat_barbell",
+"name": "Zercher Squat (Barbell)",
+"primary": "Quads",
+"secondary": [
+"Glutes",
+"Abs"
+],
+"equipment": "Barbell",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "leg_press_single_leg_machine",
+"name": "Leg Press Single Leg (Machine)",
+"primary": "Quads",
+"secondary": [
+"Glutes"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "glute_ham_raise",
+"name": "Glute Ham Raise",
+"primary": "Hamstrings",
+"secondary": [
+"Glutes"
+],
+"equipment": "Bodyweight",
+"type": "BODYWEIGHT_REPS"
+},
+{
+"id": "reverse_hyperextension_machine",
+"name": "Reverse Hyperextension (Machine)",
+"primary": "Glutes",
+"secondary": [
+"Lower Back"
+],
+"equipment": "Machine",
+"type": "WEIGHT_REPS"
+},
+{
+"id": "tennis",
+"name": "Tennis",
+"primary": "Sports",
+"secondary": [
+"Shoulders",
+"Quads",
+"Calves",
+"Forearms"
+],
+"equipment": "Racket",
+"type": "DURATION"
+},
+{
+"id": "table_tennis",
+"name": "Table Tennis",
+"primary": "Sports",
+"secondary": [
+"Forearms",
+"Shoulders",
+"Calves"
+],
+"equipment": "Racket",
+"type": "DURATION"
+},
+{
+"id": "badminton",
+"name": "Badminton",
+"primary": "Sports",
+"secondary": [
+"Shoulders",
+"Quads",
+"Calves"
+],
+"equipment": "Racket",
+"type": "DURATION"
+},
+{
+"id": "squash",
+"name": "Squash",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Glutes",
+"Shoulders"
+],
+"equipment": "Racket",
+"type": "DURATION"
+},
+{
+"id": "pickleball",
+"name": "Pickleball",
+"primary": "Sports",
+"secondary": [
+"Shoulders",
+"Quads",
+"Calves"
+],
+"equipment": "Racket",
+"type": "DURATION"
+},
+{
+"id": "cricket",
+"name": "Cricket",
+"primary": "Sports",
+"secondary": [
+"Shoulders",
+"Quads",
+"Abs"
+],
+"equipment": "Ball",
+"type": "DURATION"
+},
+{
+"id": "hockey",
+"name": "Hockey",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Hamstrings",
+"Lower Back"
+],
+"equipment": "Ball",
+"type": "DURATION"
+},
+{
+"id": "golf",
+"name": "Golf",
+"primary": "Sports",
+"secondary": [
+"Obliques",
+"Shoulders",
+"Forearms"
+],
+"equipment": "Ball",
+"type": "DURATION"
+},
+{
+"id": "football",
+"name": "Football",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Hamstrings",
+"Calves",
+"Glutes"
+],
+"equipment": "Ball",
+"type": "DURATION"
+},
+{
+"id": "basketball",
+"name": "Basketball",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Calves",
+"Shoulders"
+],
+"equipment": "Ball",
+"type": "DURATION"
+},
+{
+"id": "volleyball",
+"name": "Volleyball",
+"primary": "Sports",
+"secondary": [
+"Shoulders",
+"Quads",
+"Calves"
+],
+"equipment": "Ball",
+"type": "DURATION"
+},
+{
+"id": "kabaddi",
+"name": "Kabaddi",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Glutes",
+"Hamstrings"
+],
+"equipment": "None",
+"type": "DURATION"
+},
+{
+"id": "frisbee",
+"name": "Frisbee",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Calves",
+"Shoulders"
+],
+"equipment": "Other",
+"type": "DURATION"
+},
+{
+"id": "boxing",
+"name": "Boxing",
+"primary": "Sports",
+"secondary": [
+"Shoulders",
+"Triceps",
+"Abs"
+],
+"equipment": "None",
+"type": "DURATION"
+},
+{
+"id": "martial_arts",
+"name": "Martial Arts",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Glutes",
+"Abs",
+"Shoulders"
+],
+"equipment": "None",
+"type": "DURATION"
+},
+{
+"id": "rock_climbing",
+"name": "Rock Climbing",
+"primary": "Sports",
+"secondary": [
+"Lats",
+"Forearms",
+"Biceps"
+],
+"equipment": "None",
+"type": "DURATION"
+},
+{
+"id": "surfing",
+"name": "Surfing",
+"primary": "Sports",
+"secondary": [
+"Shoulders",
+"Upper Back",
+"Abs"
+],
+"equipment": "Other",
+"type": "DURATION"
+},
+{
+"id": "skating",
+"name": "Skating",
+"primary": "Sports",
+"secondary": [
+"Quads",
+"Glutes"
+],
+"equipment": "Other",
+"type": "DISTANCE"
+},
+{
+"id": "hiking",
+"name": "Hiking",
+"primary": "Cardio",
+"secondary": [
+"Quads",
+"Glutes",
+"Calves"
+],
+"equipment": "None",
+"type": "DISTANCE"
+},
+{
+"id": "yoga",
+"name": "Yoga",
+"primary": "Full Body",
+"secondary": [
+"Abs",
+"Hamstrings",
+"Shoulders"
+],
+"equipment": "None",
+"type": "DURATION"
+},
+{
+"id": "pilates",
+"name": "Pilates",
+"primary": "Abs",
+"secondary": [
+"Glutes",
+"Lower Back"
+],
+"equipment": "None",
+"type": "DURATION"
+},
+{
+"id": "dance",
+"name": "Dance",
+"primary": "Cardio",
+"secondary": [
+"Quads",
+"Calves",
+"Glutes"
+],
+"equipment": "None",
+"type": "DURATION"
+},
+{
+"id": "walk",
+"name": "Walk",
+"primary": "Cardio",
+"secondary": [
+"Quads",
+"Calves",
+"Glutes"
+],
+"equipment": "None",
+"type": "DISTANCE"
+}
+]

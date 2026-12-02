@@ -1,0 +1,64 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Luminous sunlit orb background -->
+    <path android:pathData="M54,5 A49,49 0 1,0 54,103 A49,49 0 1,0 54,5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="28"
+                android:gradientRadius="72">
+                <item android:offset="0.0" android:color="#FFFFF5B8" />
+                <item android:offset="0.48" android:color="#FFFFC37E" />
+                <item android:offset="1.0" android:color="#FFFF8E6B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Curved top stem -->
+    <path
+        android:pathData="M53.5,27.5 C53.5,24.0 54.8,21.5 57.5,19.5"
+        android:strokeColor="#111114"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 3-lobe leaf / calyx crown -->
+    <path
+        android:pathData="M53.5,27.5 C46.0,25.5 34.5,26.5 30.5,32.5 C29.0,34.8 33.5,36.8 39.5,35.2 C43.0,34.2 44.5,38.8 49.5,40.5 C54.5,41.8 59.5,37.0 62.5,34.5 C67.0,35.8 74.5,35.5 75.5,32.0 C76.5,27.5 63.0,25.5 53.5,27.5 Z"
+        android:strokeColor="#111114"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Left cheek contour -->
+    <path
+        android:pathData="M34.0,35.5 C23.5,42.5 21.0,58.5 27.5,69.5 C30.5,74.5 34.5,76.5 39.0,76.0"
+        android:strokeColor="#111114"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Right cheek sweeping into bottom-right curly swirl loop and tail -->
+    <path
+        android:pathData="M71.5,34.8 C83.5,41.5 86.0,59.5 78.5,70.5 C71.5,79.5 53.5,79.5 51.5,68.5 C50.0,60.5 60.5,58.0 64.5,65.0 C68.0,71.5 62.5,80.0 55.5,83.5"
+        android:strokeColor="#111114"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Left eye -->
+    <path
+        android:pathData="M41.5,44.0 C43.4,44.0 44.8,45.4 44.8,47.3 L44.8,50.5 C44.8,52.4 43.4,53.8 41.5,53.8 C39.6,53.8 38.2,52.4 38.2,50.5 L38.2,47.3 C38.2,45.4 39.6,44.0 41.5,44.0 Z"
+        android:fillColor="#111114" />
+
+    <!-- Right eye -->
+    <path
+        android:pathData="M56.5,44.0 C58.4,44.0 59.8,45.4 59.8,47.3 L59.8,50.5 C59.8,52.4 58.4,53.8 56.5,53.8 C54.6,53.8 53.2,52.4 53.2,50.5 L53.2,47.3 C53.2,45.4 54.6,44.0 56.5,44.0 Z"
+        android:fillColor="#111114" />
+</vector>

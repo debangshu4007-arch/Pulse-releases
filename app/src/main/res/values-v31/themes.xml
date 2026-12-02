@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v1.3.3: Android 12+ system splash = the loader's look: gradient centre colour (#664666, where the P sits in
+         the in-app loader) and the P mark at the loader's size (92 dp of the 288 dp icon canvas), so there is no flash. -->
+    <style name="Theme.Pulse.Launch" parent="Theme.Pulse">
+        <item name="android:windowBackground">@drawable/launch_window</item>
+        <item name="android:windowSplashScreenBackground">@color/pulse_splash_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/pulse_splash_icon</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#FF262626</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v1.3.3 launch window (pre-Android 12, and behind the first frame): onboarding gradient + centred P (loader size). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:type="linear" android:startColor="@color/pulse_onboard_top"
+                android:centerColor="@color/pulse_onboard_mid" android:centerY="0.5" android:endColor="@color/pulse_onboard_bottom" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:width="92dp" android:height="92dp" android:drawable="@drawable/pulse_mark_tight" />
+</layer-list>

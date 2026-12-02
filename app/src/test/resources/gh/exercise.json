@@ -1,0 +1,75 @@
+{
+ "dataPoints": [
+  {
+   "name": "users/111111256096816351/dataTypes/exercise/dataPoints/7797422996486764704",
+   "dataSource": {
+    "recordingMethod": "PASSIVELY_MEASURED",
+    "device": {
+     "manufacturer": "Google",
+     "displayName": "Fitbit Air"
+    },
+    "platform": "FITBIT"
+   },
+   "exercise": {
+    "interval": {
+     "startTime": "2026-10-26T12:00:00Z",
+     "startUtcOffset": "19800s",
+     "endTime": "2026-10-26T13:00:00Z",
+     "endUtcOffset": "19800s",
+     "civilStartTime": {
+      "date": {
+       "year": 2026,
+       "month": 10,
+       "day": 26
+      },
+      "time": {
+       "hours": 17,
+       "minutes": 30
+      }
+     },
+     "civilEndTime": {
+      "date": {
+       "year": 2026,
+       "month": 10,
+       "day": 26
+      },
+      "time": {
+       "hours": 18,
+       "minutes": 30
+      }
+     }
+    },
+    "exerciseType": "WEIGHTLIFTING",
+    "displayName": "Weights",
+    "activeDuration": "3540s",
+    "metricsSummary": {
+     "caloriesKcal": 412.0,
+     "averageHeartRateBeatsPerMinute": "141",
+     "activeZoneMinutes": "38",
+     "heartRateZoneDurations": {
+      "lightTime": "900s",
+      "moderateTime": "1500s",
+      "vigorousTime": "900s",
+      "peakTime": "300s"
+     }
+    }
+   }
+  },
+  {
+   "name": "users/111111256096816351/dataTypes/exercise/dataPoints/4389",
+   "exercise": {
+    "interval": {
+     "startTime": "2026-10-27T02:30:00Z",
+     "endTime": "2026-10-27T03:00:00Z",
+     "startUtcOffset": "19800s",
+     "endUtcOffset": "19800s"
+    },
+    "exerciseType": "WALKING",
+    "displayName": "",
+    "metricsSummary": {
+     "steps": "2900"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "rollupDataPoints": [
+  {
+   "startTime": "2026-10-26T13:29:00Z",
+   "endTime": "2026-10-26T13:30:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 76.0,
+    "beatsPerMinuteMax": 82.0,
+    "beatsPerMinuteMin": 71.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:28:00Z",
+   "endTime": "2026-10-26T13:29:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 75.0,
+    "beatsPerMinuteMax": 81.0,
+    "beatsPerMinuteMin": 70.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:27:00Z",
+   "endTime": "2026-10-26T13:28:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 74.0,
+    "beatsPerMinuteMax": 80.0,
+    "beatsPerMinuteMin": 69.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:26:00Z",
+   "endTime": "2026-10-26T13:27:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 73.0,
+    "beatsPerMinuteMax": 79.0,
+    "beatsPerMinuteMin": 68.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:25:00Z",
+   "endTime": "2026-10-26T13:26:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 72.0,
+    "beatsPerMinuteMax": 78.0,
+    "beatsPerMinuteMin": 67.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:24:00Z",
+   "endTime": "2026-10-26T13:25:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 76.0,
+    "beatsPerMinuteMax": 82.0,
+    "beatsPerMinuteMin": 71.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:23:00Z",
+   "endTime": "2026-10-26T13:24:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 75.0,
+    "beatsPerMinuteMax": 81.0,
+    "beatsPerMinuteMin": 70.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:22:00Z",
+   "endTime": "2026-10-26T13:23:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 74.0,
+    "beatsPerMinuteMax": 80.0,
+    "beatsPerMinuteMin": 69.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:21:00Z",
+   "endTime": "2026-10-26T13:22:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 73.0,
+    "beatsPerMinuteMax": 79.0,
+    "beatsPerMinuteMin": 68.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:20:00Z",
+   "endTime": "2026-10-26T13:21:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 72.0,
+    "beatsPerMinuteMax": 78.0,
+    "beatsPerMinuteMin": 67.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:19:00Z",
+   "endTime": "2026-10-26T13:20:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 76.0,
+    "beatsPerMinuteMax": 82.0,
+    "beatsPerMinuteMin": 71.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:18:00Z",
+   "endTime": "2026-10-26T13:19:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 75.0,
+    "beatsPerMinuteMax": 81.0,
+    "beatsPerMinuteMin": 70.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:17:00Z",
+   "endTime": "2026-10-26T13:18:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 74.0,
+    "beatsPerMinuteMax": 80.0,
+    "beatsPerMinuteMin": 69.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:16:00Z",
+   "endTime": "2026-10-26T13:17:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 73.0,
+    "beatsPerMinuteMax": 79.0,
+    "beatsPerMinuteMin": 68.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:15:00Z",
+   "endTime": "2026-10-26T13:16:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 72.0,
+    "beatsPerMinuteMax": 78.0,
+    "beatsPerMinuteMin": 67.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:14:00Z",
+   "endTime": "2026-10-26T13:15:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 76.0,
+    "beatsPerMinuteMax": 82.0,
+    "beatsPerMinuteMin": 71.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:13:00Z",
+   "endTime": "2026-10-26T13:14:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 75.0,
+    "beatsPerMinuteMax": 81.0,
+    "beatsPerMinuteMin": 70.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:12:00Z",
+   "endTime": "2026-10-26T13:13:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 74.0,
+    "beatsPerMinuteMax": 80.0,
+    "beatsPerMinuteMin": 69.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:11:00Z",
+   "endTime": "2026-10-26T13:12:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 73.0,
+    "beatsPerMinuteMax": 79.0,
+    "beatsPerMinuteMin": 68.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:10:00Z",
+   "endTime": "2026-10-26T13:11:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 72.0,
+    "beatsPerMinuteMax": 78.0,
+    "beatsPerMinuteMin": 67.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:09:00Z",
+   "endTime": "2026-10-26T13:10:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 76.0,
+    "beatsPerMinuteMax": 82.0,
+    "beatsPerMinuteMin": 71.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:08:00Z",
+   "endTime": "2026-10-26T13:09:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 75.0,
+    "beatsPerMinuteMax": 81.0,
+    "beatsPerMinuteMin": 70.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:07:00Z",
+   "endTime": "2026-10-26T13:08:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 74.0,
+    "beatsPerMinuteMax": 80.0,
+    "beatsPerMinuteMin": 69.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:06:00Z",
+   "endTime": "2026-10-26T13:07:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 73.0,
+    "beatsPerMinuteMax": 79.0,
+    "beatsPerMinuteMin": 68.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:05:00Z",
+   "endTime": "2026-10-26T13:06:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 72.0,
+    "beatsPerMinuteMax": 78.0,
+    "beatsPerMinuteMin": 67.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:04:00Z",
+   "endTime": "2026-10-26T13:05:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 76.0,
+    "beatsPerMinuteMax": 82.0,
+    "beatsPerMinuteMin": 71.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:03:00Z",
+   "endTime": "2026-10-26T13:04:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 75.0,
+    "beatsPerMinuteMax": 81.0,
+    "beatsPerMinuteMin": 70.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:02:00Z",
+   "endTime": "2026-10-26T13:03:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 74.0,
+    "beatsPerMinuteMax": 80.0,
+    "beatsPerMinuteMin": 69.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:01:00Z",
+   "endTime": "2026-10-26T13:02:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 73.0,
+    "beatsPerMinuteMax": 79.0,
+    "beatsPerMinuteMin": 68.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T13:00:00Z",
+   "endTime": "2026-10-26T13:01:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 72.0,
+    "beatsPerMinuteMax": 78.0,
+    "beatsPerMinuteMin": 67.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:59:00Z",
+   "endTime": "2026-10-26T13:00:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 154.0,
+    "beatsPerMinuteMax": 160.0,
+    "beatsPerMinuteMin": 149.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:58:00Z",
+   "endTime": "2026-10-26T12:59:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 153.0,
+    "beatsPerMinuteMax": 159.0,
+    "beatsPerMinuteMin": 148.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:57:00Z",
+   "endTime": "2026-10-26T12:58:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 152.0,
+    "beatsPerMinuteMax": 158.0,
+    "beatsPerMinuteMin": 147.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:56:00Z",
+   "endTime": "2026-10-26T12:57:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 151.0,
+    "beatsPerMinuteMax": 157.0,
+    "beatsPerMinuteMin": 146.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:55:00Z",
+   "endTime": "2026-10-26T12:56:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 150.0,
+    "beatsPerMinuteMax": 156.0,
+    "beatsPerMinuteMin": 145.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:54:00Z",
+   "endTime": "2026-10-26T12:55:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 154.0,
+    "beatsPerMinuteMax": 160.0,
+    "beatsPerMinuteMin": 149.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:53:00Z",
+   "endTime": "2026-10-26T12:54:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 153.0,
+    "beatsPerMinuteMax": 159.0,
+    "beatsPerMinuteMin": 148.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:52:00Z",
+   "endTime": "2026-10-26T12:53:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 152.0,
+    "beatsPerMinuteMax": 158.0,
+    "beatsPerMinuteMin": 147.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:51:00Z",
+   "endTime": "2026-10-26T12:52:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 151.0,
+    "beatsPerMinuteMax": 157.0,
+    "beatsPerMinuteMin": 146.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:50:00Z",
+   "endTime": "2026-10-26T12:51:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 150.0,
+    "beatsPerMinuteMax": 156.0,
+    "beatsPerMinuteMin": 145.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:49:00Z",
+   "endTime": "2026-10-26T12:50:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 154.0,
+    "beatsPerMinuteMax": 160.0,
+    "beatsPerMinuteMin": 149.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:48:00Z",
+   "endTime": "2026-10-26T12:49:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 153.0,
+    "beatsPerMinuteMax": 159.0,
+    "beatsPerMinuteMin": 148.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:47:00Z",
+   "endTime": "2026-10-26T12:48:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 152.0,
+    "beatsPerMinuteMax": 158.0,
+    "beatsPerMinuteMin": 147.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:46:00Z",
+   "endTime": "2026-10-26T12:47:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 151.0,
+    "beatsPerMinuteMax": 157.0,
+    "beatsPerMinuteMin": 146.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:45:00Z",
+   "endTime": "2026-10-26T12:46:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 150.0,
+    "beatsPerMinuteMax": 156.0,
+    "beatsPerMinuteMin": 145.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:44:00Z",
+   "endTime": "2026-10-26T12:45:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 154.0,
+    "beatsPerMinuteMax": 160.0,
+    "beatsPerMinuteMin": 149.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:43:00Z",
+   "endTime": "2026-10-26T12:44:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 153.0,
+    "beatsPerMinuteMax": 159.0,
+    "beatsPerMinuteMin": 148.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:42:00Z",
+   "endTime": "2026-10-26T12:43:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 152.0,
+    "beatsPerMinuteMax": 158.0,
+    "beatsPerMinuteMin": 147.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:41:00Z",
+   "endTime": "2026-10-26T12:42:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 151.0,
+    "beatsPerMinuteMax": 157.0,
+    "beatsPerMinuteMin": 146.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:40:00Z",
+   "endTime": "2026-10-26T12:41:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 150.0,
+    "beatsPerMinuteMax": 156.0,
+    "beatsPerMinuteMin": 145.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:39:00Z",
+   "endTime": "2026-10-26T12:40:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 154.0,
+    "beatsPerMinuteMax": 160.0,
+    "beatsPerMinuteMin": 149.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:38:00Z",
+   "endTime": "2026-10-26T12:39:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 153.0,
+    "beatsPerMinuteMax": 159.0,
+    "beatsPerMinuteMin": 148.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:37:00Z",
+   "endTime": "2026-10-26T12:38:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 152.0,
+    "beatsPerMinuteMax": 158.0,
+    "beatsPerMinuteMin": 147.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:36:00Z",
+   "endTime": "2026-10-26T12:37:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 151.0,
+    "beatsPerMinuteMax": 157.0,
+    "beatsPerMinuteMin": 146.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:35:00Z",
+   "endTime": "2026-10-26T12:36:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 150.0,
+    "beatsPerMinuteMax": 156.0,
+    "beatsPerMinuteMin": 145.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:34:00Z",
+   "endTime": "2026-10-26T12:35:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 154.0,
+    "beatsPerMinuteMax": 160.0,
+    "beatsPerMinuteMin": 149.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:33:00Z",
+   "endTime": "2026-10-26T12:34:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 153.0,
+    "beatsPerMinuteMax": 159.0,
+    "beatsPerMinuteMin": 148.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:32:00Z",
+   "endTime": "2026-10-26T12:33:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 152.0,
+    "beatsPerMinuteMax": 158.0,
+    "beatsPerMinuteMin": 147.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:31:00Z",
+   "endTime": "2026-10-26T12:32:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 151.0,
+    "beatsPerMinuteMax": 157.0,
+    "beatsPerMinuteMin": 146.0
+   }
+  },
+  {
+   "startTime": "2026-10-26T12:30:00Z",
+   "endTime": "2026-10-26T12:31:00Z",
+   "heartRate": {
+    "beatsPerMinuteAvg": 150.0,
+    "beatsPerMinuteMax": 156.0,
+    "beatsPerMinuteMin": 145.0
+   }
+  }
+ ],
+ "nextPageToken": "page-2-token"
+}

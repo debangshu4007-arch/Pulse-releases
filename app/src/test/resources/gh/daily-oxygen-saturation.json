@@ -1,0 +1,25 @@
+{
+ "dataPoints": [
+  {
+   "dataSource": {
+    "recordingMethod": "PASSIVELY_MEASURED",
+    "device": {
+     "manufacturer": "Google",
+     "displayName": "Fitbit Air"
+    },
+    "platform": "FITBIT"
+   },
+   "dailyOxygenSaturation": {
+    "date": {
+     "year": 2026,
+     "month": 10,
+     "day": 27
+    },
+    "averagePercentage": 96.4,
+    "lowerBoundPercentage": 94.0,
+    "upperBoundPercentage": 98.0,
+    "standardDeviationPercentage": 0.6
+   }
+  }
+ ]
+}

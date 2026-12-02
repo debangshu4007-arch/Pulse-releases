@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v1.3.3 onboarding gradient (sampled from Deb's Screen_3 mock; mirrors ui/onboard/OnboardArt.kt) -->
+    <color name="pulse_onboard_top">#FF4F32A7</color>
+    <color name="pulse_onboard_mid">#FF664666</color>
+    <color name="pulse_onboard_bottom">#FF262626</color>
+    <color name="pulse_splash_bg">#FF664666</color>
+</resources>

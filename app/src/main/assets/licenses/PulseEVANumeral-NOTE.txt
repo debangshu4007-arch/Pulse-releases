@@ -1,0 +1,4 @@
+Pulse EVA Numeral (res/font/eva_numeral_regular.ttf, eva_numeral_bold.ttf) is a modified font built by
+work/v101eva/make_eva_font.py for the EVA Console theme: Rajdhani SemiBold/Bold (SIL OFL 1.1, see Rajdhani-OFL.txt)
+with the digits, '-', ':' and '.' replaced by scaled DSEG7 Classic Regular/Bold glyphs (SIL OFL 1.1, see DSEG-OFL.txt).
+It is distributed under the SIL Open Font License 1.1 and is renamed so that no Reserved Font Name is used.

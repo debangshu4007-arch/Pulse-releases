@@ -1,0 +1,67 @@
+{
+ "rollupDataPoints": [
+  {
+   "startTime": "2026-10-27T02:30:00Z",
+   "endTime": "2026-10-27T03:30:00Z",
+   "steps": {
+    "countSum": "1600"
+   }
+  },
+  {
+   "startTime": "2026-10-27T01:30:00Z",
+   "endTime": "2026-10-27T02:30:00Z",
+   "steps": {
+    "countSum": "1400"
+   }
+  },
+  {
+   "startTime": "2026-10-27T00:30:00Z",
+   "endTime": "2026-10-27T01:30:00Z",
+   "steps": {
+    "countSum": "1200"
+   }
+  },
+  {
+   "startTime": "2026-10-26T23:30:00Z",
+   "endTime": "2026-10-27T00:30:00Z",
+   "steps": {
+    "countSum": "1000"
+   }
+  },
+  {
+   "startTime": "2026-10-26T22:30:00Z",
+   "endTime": "2026-10-26T23:30:00Z",
+   "steps": {
+    "countSum": "800"
+   }
+  },
+  {
+   "startTime": "2026-10-26T21:30:00Z",
+   "endTime": "2026-10-26T22:30:00Z",
+   "steps": {
+    "countSum": "600"
+   }
+  },
+  {
+   "startTime": "2026-10-26T20:30:00Z",
+   "endTime": "2026-10-26T21:30:00Z",
+   "steps": {
+    "countSum": "0"
+   }
+  },
+  {
+   "startTime": "2026-10-26T19:30:00Z",
+   "endTime": "2026-10-26T20:30:00Z",
+   "steps": {
+    "countSum": "0"
+   }
+  },
+  {
+   "startTime": "2026-10-26T18:30:00Z",
+   "endTime": "2026-10-26T19:30:00Z",
+   "steps": {
+    "countSum": "0"
+   }
+  }
+ ]
+}
